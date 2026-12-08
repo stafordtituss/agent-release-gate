@@ -1,0 +1,15 @@
+{
+  "name": "agent-release-gate",
+  "version": "0.1.0",
+  "description": "Prototype of mandate-aware credential release for AI agents: six checks before a vault lets an agent use a credential, single-use handles, and signed, hash-chained receipts.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Staford Titus Selvaraj",
+  "repository": { "type": "git", "url": "git+https://github.com/stafordtituss/agent-release-gate.git" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "test": "node --test gate.test.mjs"
+  },
+  "keywords": ["ai-agents", "credentials", "delegation", "authorization", "password-manager", "maestro", "zero-knowledge"]
+}
