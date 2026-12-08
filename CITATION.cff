@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this prototype, please cite it as below."
+type: software
+title: "agent-release-gate: a prototype of mandate-aware credential release for AI agents"
+abstract: >-
+  A prototype of mandate-aware credential release for AI agents. Before a vault
+  lets an agent use a credential, it runs six checks against the agent's whole
+  delegation chain (who, on whose behalf, within what, still valid now, how much,
+  why), hands out a single-use, tool-bound handle instead of the secret, and
+  writes a signed, hash-chained receipt for every decision.
+authors:
+  - family-names: Selvaraj
+    given-names: Staford Titus
+    orcid: "https://orcid.org/0009-0004-8227-7595"
+version: 0.1.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/stafordtituss/agent-release-gate"
+keywords:
+  - AI agents
+  - agent security
+  - delegation
+  - authorization
+  - credentials
+  - zero knowledge
+  - MAESTRO

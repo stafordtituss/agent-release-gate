@@ -1,0 +1,25 @@
+{
+  "title": "agent-release-gate: a prototype of mandate-aware credential release for AI agents",
+  "upload_type": "software",
+  "description": "A prototype of mandate-aware credential release for AI agents. Before a vault lets an agent use a credential, it runs six checks against the agent's whole delegation chain (who, on whose behalf, within what, still valid now, how much, why), hands out a single-use, tool-bound handle instead of the secret, and writes a signed, hash-chained receipt for every decision. Zero dependencies; demo data only.",
+  "creators": [
+    {
+      "name": "Selvaraj, Staford Titus",
+      "orcid": "0009-0004-8227-7595"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["AI agents", "agent security", "delegation", "authorization", "credentials", "zero knowledge", "MAESTRO"],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24598885",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/stafordtituss/delegation-control-bench",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
