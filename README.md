@@ -1,5 +1,7 @@
 # agent-release-gate
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990353.svg)](https://doi.org/10.5281/zenodo.24990353)
+
 **A prototype of mandate-aware credential release for AI agents.** Before a vault lets an agent use a credential, it runs six checks against the agent's whole delegation chain. The agent then gets a single-use, tool-bound handle instead of the secret, and every decision is written to a signed, hash-chained receipt.
 
 Zero dependencies (only `node:crypto`). Demo data only: never put real secrets in it.
@@ -75,6 +77,10 @@ It then answers "what did agents do with Maria's credentials today?" from the re
 - [agent-delegation-suite](https://github.com/stafordtituss/agent-delegation-suite): 30 executable attack scenarios ([DOI 10.5281/zenodo.24598885](https://doi.org/10.5281/zenodo.24598885))
 - [agentic-iam-threat-catalog](https://github.com/stafordtituss/agentic-iam-threat-catalog): the Table 5 threats as open data, crosswalked to OWASP, MITRE ATLAS and the OWASP AISVS
 - [AMEP](https://github.com/stafordtituss/amep): an open specification for portable, signed evidence that an agent stayed within delegated authority. Not required by this prototype.
+
+## Citing
+
+Please cite the archived release: Selvaraj, S. T. (2026). *agent-release-gate* (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.24990354 (all versions: https://doi.org/10.5281/zenodo.24990353). `CITATION.cff` has the details.
 
 ## License
 
